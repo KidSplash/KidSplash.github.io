@@ -1,0 +1,60 @@
+body {
+  background-color: dodgerblue;
+  font-family: serif;
+  margin: 0 auto;
+  max-width: 1000px;
+}
+a {
+  color: mediumblue;
+}
+main {
+  display:flex;
+  align-items:flex-start;
+  gap:24px;
+  padding:24px;
+  width:100%;
+  box-sizing:border-box;
+}
+
+.unus {
+  display:flex;
+  align-items:flex-start;
+  gap:24px; padding:24px;
+  width:100%;
+  box-sizing:border-box;
+}
+.duo {
+  flex:1;
+  min-width: 0;
+}
+.tres {
+  width:280px;
+  flex-shrink:0;
+}
+.quattor {
+  background-color:DeepSkyBlue;
+  border:3px solid DarkBlue;
+  padding:10px;
+}
+
+
+
+
+
+
+
+.content {
+  background-color: brightblue;
+  border: 3px solid darkblue;
+  width: 100%
+  flex:1; 
+  min-width: 0;
+}
+.status-box {
+  background-color: deepskyblue;
+  border: 3px solid darkblue; 
+  width: 280px;
+  height: fit-content;
+  flex-shrink: 0;
+  padding: 12px;
+}
