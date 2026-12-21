@@ -9,20 +9,19 @@ a {
 }
 
 .layout {
-  display:flex;
-  align-items:flex-start;
-  gap:24px; 
-  padding:24px;
-  width:100%;
-  box-sizing:border-box;
+  display: flex;
+  justify-content: center;
+  gap: 24px; 
+  padding: 24px;
+  box-sizing: border-box;
 }
 .content {
-  background-color: cornflowerblue;
+  background-color: skyblue;
   border: 3px solid darkblue;
   width: 100%;
   min-width: 0;
   height: fit-content;
-  flex:1; 
+  flex: auto; 
   padding: 12px;
 }
 .status-box {
@@ -31,6 +30,6 @@ a {
   width: 280px;
   min-width: 0;
   height: fit-content;
-  flex-shrink: 0;
+  flex: auto;
   padding: 12px;
 }
