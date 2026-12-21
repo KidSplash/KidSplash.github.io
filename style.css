@@ -20,16 +20,16 @@ a {
   background-color: brightblue;
   border: 3px solid darkblue;
   width: 100%;
-  flex:1; 
   min-width: 0;
-}
-.side {
-  width:280px;
-  flex-shrink:0;
+  height: fit-content;
+  flex:1; 
+  padding: 12px;
 }
 .status-box {
   background-color: deepskyblue;
   border: 3px solid darkblue;
+  width: 280px;
+  min-width: 0;
   height: fit-content;
   flex-shrink: 0;
   padding: 12px;
