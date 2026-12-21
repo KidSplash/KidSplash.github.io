@@ -1,3 +1,7 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
 body {
   background-color: dodgerblue;
   font-family: sans-serif;
@@ -23,10 +27,10 @@ a {
 .content {
   background-color: skyblue;
   border: 3px solid darkblue;
-  width: 100%;
   min-width: 0;
   height: fit-content;
   flex: 4; 
+  flex-wrap: wrap;
   padding: 12px;
 }
 .status-box {
@@ -35,5 +39,6 @@ a {
   min-width: 0;
   height: fit-content;
   flex: 1;
+  flex: 1 1 220px;
   padding: 12px;
 }
