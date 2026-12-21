@@ -1,5 +1,10 @@
 body {
   background-color: dodgerblue;
+  font-family: sans-serif;
+  margin: 0 auto;
+}
+head {
+  background-color: dodgerblue;
   font-family: serif;
   margin: 0 auto;
   max-width: 1000px;
