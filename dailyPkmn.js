@@ -9,4 +9,4 @@ const days = ["Bulbasaur", "Ivysaur", "Venusaur", "Charmander", "Charmeleon", "C
               "Metapod", "Butterfree", "Weedle", "Kakuna", "Beedrill", "Pidgey", "Pidgeotto", "Pidgeot", "Rattata", "Raticate",
               "Spearow", "Fearow", "Ekans", "Arbok", "Pikachu", "Raichu", "Sandshrew", "Sandslash", "Nidoran", "Nidorina", "Nidoqueen"];
 
-document.getElementById("dailyPkmm".textContent = "Today is " + days[day] + "day in the month of " + months[month] + "and the season of " + seasons[season];
+document.getElementById("dailyPkmm".textContent = "The Pokemon of today is " + days[day] + ". In the month of " + months[month] + "and the season of " + seasons[season];
