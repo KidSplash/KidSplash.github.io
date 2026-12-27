@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body style="background-color:dodgerblue; text-align:left">
+    <div style="text-align:center">
+      <h1>
+        4-Bit Computer Commands List
+      </h1>
+    </div>
+    
+    <div class="layout">
+      <aside class="status-box">
+          <div style="text-align:left;">
+            <a href="index.html">Home Page</a>
+            <br>
+            <a href="links.html">Links Page</a>
+            <br>
+            <a href="favs.html">Favorites Page</a>
+            <br>
+            <a href="comp4-0.html">4-Bit Computer</a>
+          </div>
+        </aside>
+      
+      <main class="content">
+        <div style="text-align:left">
+          <h3>How the computer works:</h3>
+          <p>
+            This is a 4-bit computer, so each of its commands is 4 bits (or 1 nibble) long. Some commands have a nibble or two of extra
+            data which takes up nibbles in the memory behind them. There are 16 different commands, one of which currently does not work,
+            so I will not list it. 
+            <br>
+            The RAM, ROM, and Output are held in 16 different pages, each with 16 nibbles. The first 10 (pages 0-9)
+            are ROM, the next 4 (10-14) are RAM, and the last one is the Output.
+            <br>
+            The output page can carry the coordinates of up to 4 lines. Each line takes 4 nibbles in the order x1, y1, x2, y2. A line from 
+            the top left to the top right of the screen would be 0, 0, 15, 15. 
+            <br>
+            Please write all commands exactly as written, replacing "#" with an integer between 0 and 15. Always end commands with a semi-colon
+            which is placed immediately after the last letter/number of the command (no whitespace between them). The program will end if it
+            reaches the last nibble of ROM (page 10, nibble 15).
+          </p>
+          
+          <h3>Computer Specs:</h3>
+          <p>
+            * RAM: 32 nibbles
+            * ROM: 160 nibbles
+            * Out: 16 nibbles
+            * Regs: 16 4-bit Memory Registers
+            * Accs: 2 4-bit Accumulators (A and B), each has an extra bit to show if they are negative
+            * Operators: And, Or, A = -A, A = A + B, A = A + 1, Swap A and B
+          </p>
+
+          <h3>Commands:</h3>
+          <table>
+            <tr>
+              <th>How to write command</th>
+              <th>Definition</th>
+              <th>Number of Nibbles</th>
+            </tr>
+            <tr>
+              <th>nul</th>
+              <th>Does nothing (Default)</th>
+              <th>1</th>
+            </tr><tr>
+              <th>ram # # = a</th>
+              <th>Load RAM at address # # with A</th>
+              <th>3</th>
+            </tr><tr>
+              <th>a = ram # #</th>
+              <th>Load A with RAM at address # #</th>
+              <th>3</th>
+            </tr><tr>
+              <th>pga</th>
+              <th>Jump to Page at index A</th>
+              <th>1</th>
+            </tr><tr>
+              <th>and</th>
+              <th>A = A and B (bitwise)</th>
+              <th>1</th>
+            </tr><tr>
+              <th>ior</th>
+              <th>A = A or B (bitwise)</th>
+              <th>1</th>
+            </tr><tr>
+              <th>neg</th>
+              <th>A = -A</th>
+              <th>1</th>
+            </tr><tr>
+              <th>swp</th>
+              <th>Swaps the values of A and B, so A = B and B = A</th>
+              <th>1</th>
+            </tr><tr>
+              <th>add</th>
+              <th>A = A + B</th>
+              <th>1</th>
+            </tr><tr>
+              <th>inc</th>
+              <th>A = A + 1</th>
+              <th>1</th>
+            </tr><tr>
+              <th>jeq</th>
+              <th>Jump to line A if B = 0 (does not jump outside of current page)</th>
+              <th>1</th>
+            </tr><tr>
+              <th>jnt</th>
+              <th>Jump to line A if B != 0 (does not jump outside of current page)</th>
+              <th>1</th>
+            </tr><tr>
+              <th>a = reg #</th>
+              <th>Load A with Register number #</th>
+              <th>2</th>
+            </tr><tr>
+              <th>reg # = a</th>
+              <th>Load Register number # with A</th>
+              <th>2</th>
+            </tr><tr>
+              <th>a = #</th>
+              <th>Load A with #</th>
+              <th>2</th>
+            </tr>
+          </table>
+        </div>
+      </main>
+      <div>
+        <aside class="status-box">
+          <h3>Current Status</h3>
+          <ul>
+            <li>Reading: The Martian</li>
+            <li>Watching: Station 11</li>
+            <li>Playing: The Last of Us Part 1, Call of Duty MW</li>
+            <li>Coding: A 4-Bit Virtual Computer</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </body>
+</html>
