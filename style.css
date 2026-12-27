@@ -16,6 +16,11 @@ head {
 a {
   color: mediumblue;
 }
+textarea {
+  border-radius: 0;
+  resize: none;
+  width: 100%;
+}
 
 .layout {
   display: flex;
