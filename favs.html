@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <link rel="stylesheet" href="style.css">
+    <script src="status.js" defer></script>
   </head>
   <body style="background-color:dodgerblue; text-align:left">
     <div style="text-align:center">
@@ -11,17 +12,7 @@
     </div>
     
     <div class="layout">
-      <aside class="status-box">
-        <div style="text-align:left;">
-          <a href="index.html">Home Page</a>
-          <br>
-          <a href="about.html">About Page</a>
-          <br>
-          <a href="links.html">Links Page</a>
-          <br>
-          <a href="oldstories.html">Old Short Stories</a>
-        </div>
-      </aside>
+      <aside class="status-box" id="navi"></aside>
 
       <main class="content">
         <div style="text-align:left">
@@ -86,15 +77,7 @@
         </div>
       </main>
 
-      <aside class="status-box">
-        <h3>Current Status</h3>
-        <ul>
-          <li>Reading: The Martian/Pokemon Adventures/A Monster Calls</li>
-          <li>Watching: Station 11</li>
-          <li>Playing: The Last of Us Part 1, Hollow Knight</li>
-          <li>Coding: A 4-Bit Virtual Computer</li>
-        </ul>
-      </aside>
+      <aside class="status-box" id="status"></aside>
     </div>
   </body>
 </html>
