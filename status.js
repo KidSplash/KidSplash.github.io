@@ -24,3 +24,4 @@ const naviHtml = `
 `;
 document.getElementById('status').innerHTML = statusHtml;
 document.getElementById('navi').innerHTML = naviHtml;
+document.getElementById('navi(fold1)').innerHTML = naviHtml.replaceAll('="', '="../');
