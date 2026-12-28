@@ -25,33 +25,6 @@
       
       <main class="content">
         <div style="text-align:left">
-          <h3>How the computer works:</h3>
-          <p>
-            This is a 4-bit computer, so each of its commands is 4 bits (or 1 nibble) long. Some commands have a nibble or two of extra
-            data which takes up nibbles in the memory behind them. There are 16 different commands, one of which currently does not work,
-            so I will not list it. 
-            <br>
-            The RAM, ROM, and Output are held in 16 different pages, each with 16 nibbles. The first 10 (pages 0-9)
-            are ROM, the next 4 (10-14) are RAM, and the last one is the Output.
-            <br>
-            The output page can carry the coordinates of up to 4 lines. Each line takes 4 nibbles in the order x1, y1, x2, y2. A line from 
-            the top left to the top right of the screen would be 0, 0, 15, 15. 
-            <br>
-            Please write all commands exactly as written, replacing "#" with an integer between 0 and 15. Always end commands with a semi-colon
-            which is placed immediately after the last letter/number of the command (no whitespace between them). The program will end if it
-            reaches the last nibble of ROM (page 10, nibble 15).
-          </p>
-          
-          <h3>Computer Specs:</h3>
-          <p>
-            * RAM: 32 nibbles
-            * ROM: 160 nibbles
-            * Out: 16 nibbles
-            * Regs: 16 4-bit Memory Registers
-            * Accs: 2 4-bit Accumulators (A and B), each has an extra bit to show if they are negative
-            * Operators: And, Or, A = -A, A = A + B, A = A + 1, Swap A and B
-          </p>
-
           <h3>Commands:</h3>
           <table>
             <tr>
@@ -121,15 +94,47 @@
               <th>2</th>
             </tr>
           </table>
+          
+          <h3>How the computer works:</h3>
+          <p>
+            This is a 4-bit computer, so each of its commands is 4 bits (or 1 nibble) long. Some commands have a nibble or two of extra
+            data which takes up nibbles in the memory behind them. There are 16 different commands, one of which currently does not work,
+            so I will not list it. 
+            <br>
+            The RAM, ROM, and Output are held in 16 different pages, each with 16 nibbles. The first 10 (pages 0-9)
+            are ROM, the next 4 (10-14) are RAM, and the last one is the Output.
+            <br>
+            The output page can carry the coordinates of up to 4 lines. Each line takes 4 nibbles in the order x1, y1, x2, y2. A line from 
+            the top left to the top right of the screen would be 0, 0, 15, 15. 
+            <br>
+            Please write all commands exactly as written, replacing "#" with an integer between 0 and 15. Always end commands with a semi-colon
+            which is placed immediately after the last letter/number of the command (no whitespace between them). The program will end if it
+            reaches the last nibble of ROM (page 10, nibble 15).
+          </p>
+          
+          <h3>Computer Specs:</h3>
+          <p>
+            * RAM: 32 nibbles
+            <br>
+            * ROM: 160 nibbles
+            <br>
+            * Out: 16 nibbles
+            <br>
+            * Regs: 16 4-bit Memory Registers
+            <br>
+            * Accs: 2 4-bit Accumulators (A and B), each has an extra bit to show if they are negative
+            <br>
+            * Operators: And, Or, A = -A, A = A + B, A = A + 1, Swap A and B
+          </p>
         </div>
       </main>
       <div>
         <aside class="status-box">
           <h3>Current Status</h3>
           <ul>
-            <li>Reading: The Martian</li>
+            <li>Reading: The Martian/Pokemon Adventure/A Monster Calls</li>
             <li>Watching: Station 11</li>
-            <li>Playing: The Last of Us Part 1, Call of Duty MW</li>
+            <li>Playing: The Last of Us Part 1, Hollow Knight</li>
             <li>Coding: A 4-Bit Virtual Computer</li>
           </ul>
         </aside>
