@@ -19,8 +19,10 @@ a {
 textarea {
   border-radius: 0;
   resize: none;
+  field-sizing: content;
   width: 100%;
-  height: 250 px;
+  min-height: 4lh;
+  max-height: 15lh;
 }
 
 .layout {
