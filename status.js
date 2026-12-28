@@ -22,6 +22,13 @@ const naviHtml = `
     </p>
   </div>
 `;
+
 document.getElementById('status').innerHTML = statusHtml;
-document.getElementById('navi').innerHTML = naviHtml;
-document.getElementById('navi(fold1)').innerHTML = naviHtml.replaceAll('="', '="../');
+const fold0 = document.getElementById('navi');
+if (fold0) {
+  document.getElementById('navi').innerHTML = naviHtml;
+}
+const fold1 = document.getElementById('navi-fold1');
+if (fold1) {
+  document.getElementById('navi-fold1').innerHTML = naviHtml.replaceAll(`="`, `="../`);
+}
