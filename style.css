@@ -20,6 +20,7 @@ textarea {
   border-radius: 0;
   resize: none;
   width: 100%;
+  height: 250 px;
 }
 
 .layout {
