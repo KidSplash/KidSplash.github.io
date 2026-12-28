@@ -2,24 +2,16 @@
 <html lang="en">
   <head>
     <link rel="stylesheet" href="../style.css">
+    <script src="status.js" defer></script>
+  </head>
+  <body>
     <div style="text-align:center;">
       <h1>The Rise and Fall of Khankarissan the Dreaded</h1>
       <p>A short story I wrote in high school, so don't expect it to be very good.</p>
     </div>
-  </head>
-  <body>
+    
     <div class="layout">
-      <aside class="status-box">
-        <div style="text-align:left;">
-          <a href="about.html">About Page</a>
-          <br>
-          <a href="links.html">Links Page</a>
-          <br>
-          <a href="favs.html">Favorites Page</a>
-          <br>
-          <a href="../oldstories.html">Old Stories</a>
-        </div>
-      </aside>
+      <aside class="status-box" id="navi"></aside>
       
       <main class="content">
         <div style="text-align:left;">
@@ -132,15 +124,7 @@
         </div>
       </main>
 
-      <aside class="status-box">
-        <h3>Current Status</h3>
-        <ul>
-          <li>Reading: The Martian/Pokemon Adventures/A Monster Calls</li>
-          <li>Watching: Station 11</li>
-          <li>Playing: The Last of Us Part 1, Hollow Knight</li>
-          <li>Coding: A 4-Bit Virtual Computer</li>
-        </ul>
-      </aside>
+      <aside class="status-box" id="status"></aside>
     </div>
     
   </body>
