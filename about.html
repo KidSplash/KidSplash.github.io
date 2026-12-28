@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <link rel="stylesheet" href="style.css">
+    <script src="status.js" defer></script>
   </head>
   <body style="background-color:dodgerblue; text-align:left">
     <div style="text-align:center">
@@ -11,17 +12,7 @@
     </div>
     
     <div class="layout">
-      <aside class="status-box">
-        <div style="text-align:left;">
-          <a href="index.html">Home Page</a>
-          <br>
-          <a href="links.html">Links Page</a>
-          <br>
-          <a href="favs.html">Favorites Page</a>
-          <br>
-          <a href="oldstories.html">Old Short Stories</a>
-        </div>
-      </aside>
+      <aside class="status-box" id="navi"></aside>
       
       <main class="content">
         <div style="text-align:left">
@@ -29,10 +20,10 @@
             About me and this website:
           </h2>
           <p>
-            My (online) name is KidSplash or just Splash. In my freetime, I like to code and play Minecraft on Hypixel.
+            My (online) name is KidSplash or just Splash. In my freetime, I like to code or play videogames or read.
           </p>
           <p>
-            I made this website as a place to show the things (usually programming related) I make. I don't know how often I will update this place, I guess whenever I need to. Pretty much everything I make on this site will be family friendly. However, I have links to other sites that may have other age ratings.
+            I made this website as a place to show the things (usually programming related) I make. I don't know how often I will update this place, I guess whenever I need to. Pretty much everything I make on this site will be family friendly. However, I may have links to other sites that may have other age ratings.
           </p>
           <p>
             I learned HTML and CSS to make this website, but I also like to code in JavaScript, C++, and Python.
@@ -54,7 +45,7 @@
           </p>
           
           <h2>
-            Now:
+            Currently:
           </h2>
           <p>
             I am currently making a little 4-bit virtual computer. I was also writing my own programming language, <a href="https://github.com/KidSplash/Tortilla-Lang"> Tortilla-lang </a>.
@@ -62,15 +53,7 @@
         </div>
       </main>
 
-      <aside class="status-box">
-        <h3>Current Status</h3>
-        <ul>
-          <li>Reading: The Martian/Pokemon Adventures/A Monster Calls</li>
-          <li>Watching: Station 11</li>
-          <li>Playing: The Last of Us Part 1, Hollow Knight</li>
-          <li>Coding: A 4-Bit Virtual Computer</li>
-        </ul>
-      </aside>
+      <aside class="status-box" id="status"></aside>
     </div>
   </body>
 </html>
