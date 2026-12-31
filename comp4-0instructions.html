@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <link rel="stylesheet" href="style.css">
+    <script scr="status.js"></script>
   </head>
   <body style="background-color:dodgerblue; text-align:left">
     <div style="text-align:center">
@@ -11,17 +12,7 @@
     </div>
     
     <div class="layout">
-      <aside class="status-box">
-          <div style="text-align:left;">
-            <a href="index.html">Home Page</a>
-            <br>
-            <a href="links.html">Links Page</a>
-            <br>
-            <a href="favs.html">Favorites Page</a>
-            <br>
-            <a href="comp4-0.html">4-Bit Computer</a>
-          </div>
-        </aside>
+      <aside class="status-box" id="navi"></aside>
       
       <main class="content">
         <div style="text-align:left">
@@ -33,92 +24,106 @@
               <th>Number of Nibbles</th>
             </tr>
             <tr>
-              <th>nul</th>
-              <th>Does nothing (Default)</th>
-              <th>1</th>
+              <td>nul</td>
+              <td>Does nothing (Default)</td>
+              <td>1</td>
             </tr><tr>
-              <th>ram # # = a</th>
-              <th>Load RAM at address # # with A</th>
-              <th>3</th>
+              <td>ram # # = a</td>
+              <td>Load RAM at address # # with A</td>
+              <td>3</td>
             </tr><tr>
-              <th>a = ram # #</th>
-              <th>Load A with RAM at address # #</th>
-              <th>3</th>
+              <td>a = ram # #</td>
+              <td>Load A with RAM at address # #</td>
+              <td>3</td>
             </tr><tr>
-              <th>pga</th>
-              <th>Jump to Page at index A</th>
-              <th>1</th>
+              <td>pga</td>
+              <td>Jump to Page at index A</td>
+              <td>1</td>
             </tr><tr>
-              <th>and</th>
-              <th>A = A and B (bitwise)</th>
-              <th>1</th>
+              <td>and</td>
+              <td>A = A and B (bitwise)</td>
+              <td>1</td>
             </tr><tr>
-              <th>ior</th>
-              <th>A = A or B (bitwise)</th>
-              <th>1</th>
+              <td>ior</td>
+              <td>A = A or B (bitwise)</td>
+              <td>1</td>
             </tr><tr>
-              <th>neg</th>
-              <th>A = -A</th>
-              <th>1</th>
+              <td>neg</td>
+              <td>A = -A</td>
+              <td>1</td>
             </tr><tr>
-              <th>swp</th>
-              <th>Swaps the values of A and B, so A = B and B = A</th>
-              <th>1</th>
+              <td>swp</td>
+              <td>Swaps the values of A and B, so A = B and B = A</td>
+              <td>1</td>
             </tr><tr>
-              <th>add</th>
-              <th>A = A + B</th>
-              <th>1</th>
+              <td>add</td>
+              <td>A = A + B</td>
+              <td>1</td>
             </tr><tr>
-              <th>inc</th>
-              <th>A = A + 1</th>
-              <th>1</th>
+              <td>inc</td>
+              <td>A = A + 1</td>
+              <td>1</td>
             </tr><tr>
-              <th>jeq</th>
-              <th>Jump to line A if B = 0 (does not jump outside of current page)</th>
-              <th>1</th>
+              <td>jeq</td>
+              <td>Jump to line A if B = 0 (does not jump outside of current page)</td>
+              <td>1</td>
             </tr><tr>
-              <th>jnt</th>
-              <th>Jump to line A if B != 0 (does not jump outside of current page)</th>
-              <th>1</th>
+              <td>jnt</td>
+              <td>Jump to line A if B != 0 (does not jump outside of current page)</td>
+              <td>1</td>
             </tr><tr>
-              <th>a = reg #</th>
-              <th>Load A with Register number #</th>
-              <th>2</th>
+              <td>a = reg #</td>
+              <td>Load A with Register number #</td>
+              <td>2</td>
             </tr><tr>
-              <th>reg # = a</th>
-              <th>Load Register number # with A</th>
-              <th>2</th>
+              <td>reg # = a</td>
+              <td>Load Register number # with A</td>
+              <td>2</td>
             </tr><tr>
-              <th>a = #</th>
-              <th>Load A with #</th>
-              <th>2</th>
+              <td>a = #</td>
+              <td>Load A with #</td>
+              <td>2</td>
+            </tr><tr>
+              <td>out</td>
+              <td>Change Output Page</td>
+              <td>1</td>
             </tr>
           </table>
           
           <h3>How the computer works:</h3>
           <p>
             This is a 4-bit computer, so each of its commands is 4 bits (or 1 nibble) long. Some commands have a nibble or two of extra
-            data which takes up nibbles in the memory behind them. There are 16 different commands, one of which currently does not work,
-            so I will not list it. 
-            <br>
-            The RAM, ROM, and Output are held in 16 different pages, each with 16 nibbles. The first 10 (pages 0-9)
-            are ROM, the next 4 (10-14) are RAM, and the last one is the Output.
-            <br>
+            data which takes up nibbles in the memory behind them.
+          </p>
+          <p>
+            The memory of the computer is divided into 4 parts. The first part is called the Registers, and there are 16 of them.
+            The first 2 (Reg 0 and Reg 1) contain the PC and PG values. You can modify the Registers with the <b>reg # = a;</b> command.
+            The other 3 parts are ROM (160 nibbles), RAM (80 nibbles), and Out (64 nibbles). You can access these with <b>ram # # = a;</b>.
+            ROM is where your code is stored, so you can write up to 160 nibbles of code. The RAM is where you can store variables, similar to
+            the Registers, but storing numbers in RAM takes 1 more nibble of code. 
+          </p>
+          <p>
+            The ROM is stored in <b>ram 0-9 0-15 = a;</b>, RAM is
+            stored in <b>ram 10-14 0-15 = a;</b>, and Out is stored in <b>ram 15 0-15 = a;</b>. There are 4 pages of Out, but only one can be accessed
+            at a time. To access a different Out page, use the <b>out;</b> command.
+          </p>
+          <p>
             The output page can carry the coordinates of up to 4 lines. Each line takes 4 nibbles in the order x1, y1, x2, y2. A line from 
             the top left to the top right of the screen would be 0, 0, 15, 15. 
-            <br>
+          </p>
+          <p>
             Please write all commands exactly as written, replacing "#" with an integer between 0 and 15. Always end commands with a semi-colon
             which is placed immediately after the last letter/number of the command (no whitespace between them). The program will end if it
-            reaches the last nibble of ROM (page 10, nibble 15).
+            reaches the last nibble of ROM (page 9, nibble 15).
           </p>
           
           <h3>Computer Specs:</h3>
           <p>
-            * RAM: 32 nibbles
+            * RAM: 80 nibbles
             <br>
             * ROM: 160 nibbles
             <br>
-            * Out: 16 nibbles
+            * Out: 64 nibbles
             <br>
             * Regs: 16 4-bit Memory Registers
             <br>
@@ -129,15 +134,7 @@
         </div>
       </main>
       <div>
-        <aside class="status-box">
-          <h3>Current Status</h3>
-          <ul>
-            <li>Reading: The Martian/Pokemon Adventure/A Monster Calls</li>
-            <li>Watching: Station 11</li>
-            <li>Playing: The Last of Us Part 1, Hollow Knight</li>
-            <li>Coding: A 4-Bit Virtual Computer</li>
-          </ul>
-        </aside>
+        <aside class="status-box" id="status"></aside>
       </div>
     </div>
   </body>
