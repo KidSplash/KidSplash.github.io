@@ -1,10 +1,10 @@
 const statusHtml = `
   <h3>Current Status</h3>
   <ul>
-    <li>Reading: The Martian/Pokemon Adventures/A Monster Calls</li>
+    <li>Reading: Pokemon Adventures, To Kill a Mockingbird</li>
     <li>Watching: Station 11</li>
-    <li>Playing: The Last of Us Part 1, Hollow Knight</li>
-    <li>Coding: A 4-Bit Virtual Computer</li>
+    <li>Playing: Hollow Knight</li>
+    <li>Coding: A 4-Bit Virtual Computer, Procedural Conlang Generator</li>
   </ul>
 `;
 const naviHtml = `
@@ -19,6 +19,8 @@ const naviHtml = `
       <a href="favs.html">Favorites Page</a>
       <br>
       <a href="oldstories.html">Old Short Stories</a>
+      <br>
+      <a href="comp4-0.html">4-Bit Computer</a>
     </p>
   </div>
 `;
