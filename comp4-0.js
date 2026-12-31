@@ -250,8 +250,9 @@ const run = function(){
         out(2);
         out(3);
     }
-    if(running === false){ return; }
-    requestAnimationFrame(run);
+    if(running == true){
+        requestAnimationFrame(run);
+    }
 }
 const stop = function(){
     running = false;
