@@ -252,3 +252,6 @@ const run = function(){
         return;
     }
 }
+const stop = function(){
+    running = false;
+}
