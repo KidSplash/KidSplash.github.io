@@ -239,10 +239,10 @@ const deCode = function(text){
 
 //Run
 let running = false;
-let counter = 0;
+let reset = 0;
 let code = 0;
 const run = function(){
-    while(code != 1 && counter != 16){
+    while(code != 1 && reset <= 16){
         code = counter();
         opCode(code);
         clear();
@@ -250,7 +250,7 @@ const run = function(){
         out(1);
         out(2);
         out(3);
-        counter++;
+        reset++;
     }
     if(running == true){
         requestAnimationFrame(run);
