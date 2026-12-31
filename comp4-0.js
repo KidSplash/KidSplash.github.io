@@ -162,6 +162,12 @@ const loneWords = new Map([
   ['pga', () => commands.pga()]
 ])
 const deCode = function(text){
+  running = false;
+  PC = 0;
+  PG = 0;
+  curInst = 0;
+  curPage = 0;
+  
   const code = text.replace(/\r?\n/g, " ").toLowerCase().split(";");
   for(let i = 0; i < code.length; i++){
     let curLine = code[i].trim().split(" ");
@@ -235,9 +241,9 @@ const run = function(){
   opCode(counter());
   clear();
   out(0);
-  //out(1);
-  //out(2);
-  //out(3);
+  out(1);
+  out(2);
+  out(3);
   if(running === true){
     requestAnimationFrame(run);
   }
@@ -245,15 +251,3 @@ const run = function(){
     return;
   }
 }
-
-window.addEventListener('keyup', e => {
-  let word = e.key.toLowerCase();
-  if(word === "meta"){
-    running = false;
-    PC = 0;
-    PG = 0;
-    curInst = 0;
-    curPage = 0;
-    deCode(editor.value);
-  }
-});
