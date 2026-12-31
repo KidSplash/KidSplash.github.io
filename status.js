@@ -25,6 +25,7 @@ const naviHtml = `
   </div>
 `;
 
+
 document.getElementById('status').innerHTML = statusHtml;
 const fold0 = document.getElementById('navi');
 if (fold0) {
