@@ -38,12 +38,14 @@ const counter = function(){
     return a;
 }
 const opCode = function(op){
-    if(op === 1 && PG === 15){
-        All[counter() + Out][counter()] = A;
-    }else if(op === 1) {
-        All[counter()][counter()] = A;
-    }else if(op === 2 && PG === 15){
-        A = All[counter() + Out][counter()];
+    if(op === 1) {
+        let next = counter();
+        if(next == 15){ next += Out; }
+        All[next][counter()] = A;
+    }else if(op === 2){
+        let next = counter();
+        if(next == 15){ next += Out; }
+        A = All[next][counter()];
     }else if(op === 2){
         A = All[counter()][counter()];
     }else if(op === 3){
@@ -238,19 +240,17 @@ const deCode = function(text){
 //Run
 let running = false;
 const run = function(){
-    if(PG === 9 && PC === 15){ running = false; }
-    opCode(counter());
-    clear();
-    out(0);
-    out(1);
-    out(2);
-    out(3);
-    if(running === true){
-        requestAnimationFrame(run);
+    let code = 0;
+    while(code != 1){
+        code = counter();
+        opCode(code);
+        clear();
+        out(0);
+        out(1);
+        out(2);
+        out(3);
     }
-    else{
-        return;
-    }
+    requestAnimationFrame(run);
 }
 const stop = function(){
     running = false;
