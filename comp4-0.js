@@ -227,7 +227,7 @@ const deCode = function(text){
             case curLine[0] === "reg" && !isNaN(curLine[1]) && curLine[2] === "=" && curLine[3] === "a":
                 All[curPage][curInst] = 13;
                 counterR();
-                All[curPage][curInst] = curLine[2];
+                All[curPage][curInst] = curLine[1];
                 counterR();
         }
     }
