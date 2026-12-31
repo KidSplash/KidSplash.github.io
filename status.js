@@ -30,8 +30,6 @@ const naviHtml = `
       <a href="favs.html">Favorites Page</a>
       <br>
       <a href="oldstories.html">Old Short Stories</a>
-      <br>
-      <a href="comp4-0.html">4-Bit Computer</a>
     </p>
   </div>
 `;
