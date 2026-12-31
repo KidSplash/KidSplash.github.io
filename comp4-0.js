@@ -252,6 +252,7 @@ const run = function(){
         out(3);
         reset++;
     }
+    reset = 0;
     if(running == true){
         requestAnimationFrame(run);
     }
