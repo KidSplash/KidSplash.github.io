@@ -3,6 +3,7 @@
   <head>
     <link rel="stylesheet" href="style.css">
     <script src="comp4-0.js" defer></script>
+    <script src="status.js" defer></script>
   </head>
   <body style="background-color:dodgerblue; text-align:left">
     <div style="text-align:center">
@@ -19,14 +20,17 @@
       <main class="content">
         <div style="text-align:left">
           <p>
-            This is a virtual 4-bit computer I made in JavaScript for fun. Its inner workings are not realistically emulated, it was just for practicing JS.
+            This is a virtual 4-bit computer I made in JavaScript for fun.
           </p>
           <p>
-            You can type assembly code into the command-prompt looking thing below. Then press the command button to run the code (it will display in the square below your code).
+            You can type assembly code into the command-prompt looking thing below. Then press the run button to run the code (it will display in the square below your code).
           </p>
           <p>
             <a href="comp4-0instructions.html">Click here for instructions on how to code in this computer's assembly</a>
             (I would greatly advise it, unless you somehow memorized my assembly language).
+          </p>
+          <p>
+            <button type="button" onclick="run()">Run</button>
           </p>
           <textarea 
             id="editor" 
@@ -34,30 +38,12 @@
             spellcheck="false" 
             autocorrect="off" 
             autocapitalize="off" 
-            autocomplete="off">
-          </textarea>
+            autocomplete="off"></textarea>
         </div>
       </main>
       <div>
-        <aside class="status-box">
-          <div style="text-align:left;">
-            <a href="index.html">Home Page</a>
-            <br>
-            <a href="links.html">Links Page</a>
-            <br>
-            <a href="favs.html">Favorites Page</a>
-          </div>
-        </aside>
-        
-        <aside class="status-box">
-          <h3>Current Status</h3>
-          <ul>
-            <li>Reading: The Martian</li>
-            <li>Watching: Station 11</li>
-            <li>Playing: The Last of Us Part 1, Call of Duty MW</li>
-            <li>Coding: A 4-Bit Virtual Computer</li>
-          </ul>
-        </aside>
+        <aside class="status-box" id="navi"></aside>
+        <aside class="status-box" id="status"></aside>
       </div>
     </div>
   </body>
