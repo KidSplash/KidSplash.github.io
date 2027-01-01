@@ -1,5 +1,6 @@
 const now = new Date();
-const day = Math.floor(new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime() / (1000 * 60 * 60 * 24));
+const startOfYear = new Date(now.getFullYear(), 0, 1);
+const dayOfYear = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(now.getFullYear(), 0, 1)) / 86_400_000) + 1;
 const month = now.getMonth();
 const season = Math.floor((month + 1) / 3);
 
