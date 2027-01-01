@@ -14,7 +14,7 @@ let PC = 0;
 let PG = 0;
 let Reg = new Uint8Array(4);
 let Out = 0;
-let NA = 0;
+let NA = 0;//0 = +, 1 = -
 let NB = 0;
 let All = Array.from({ length: 19 }, () => new Uint8Array(16));
 
@@ -65,11 +65,19 @@ const opCode = function(op){
         let a = (NA * 2) - 1;
         let b = (NB * 2) - 1;
         A = A * -a + B * -b;
+        NA = +(A < 0);
         A = A & 0xF;
-        NA = +(A > 0);
     }else if(op === 9){
-        NA = +(A > 0) & NA;
-        A = (A + 1) & 0xF;
+        if(NA === 0){ A++; }
+        else {
+            if(A == 0){
+                NA = 0;
+                A = 1;
+            }
+            else {
+                A -= 1;
+            }
+        }
     }else if(op === 10 && B === 0){
         PC = A;
     }else if(op === 11 && B !== 0){
