@@ -26,10 +26,10 @@ let curPage = 0;
 const counter = function(){
     let a = All[PG][PC];
     PC ++;
-    if(PC === 16){
+    if(PC >= 16){
         PC = 0;
         PG ++;
-        if(PG === 10){
+        if(PG >= 10){
             PG = 0;
         }
     }
@@ -46,8 +46,6 @@ const opCode = function(op){
         let next = counter();
         if(next == 15){ next += Out; }
         A = All[next][counter()];
-    }else if(op === 2){
-        A = All[counter()][counter()];
     }else if(op === 3){
         PG = A;
     }else if(op === 4){
@@ -68,11 +66,10 @@ const opCode = function(op){
         let b = (NB * 2) - 1;
         A = A * -a + B * -b;
         A = A & 0xF;
-        NA = A > 0;
+        NA = +(A > 0);
     }else if(op === 9){
-        let a = (NA * 2) - 1;
         NA = +(A > 0) & NA;
-        A = (A + -a) & 0xF;
+        A = (A + 1) & 0xF;
     }else if(op === 10 && B === 0){
         PC = A;
     }else if(op === 11 && B !== 0){
@@ -245,14 +242,15 @@ const run = function(){
     while(code != 1 && reset <= 16){
         code = counter();
         opCode(code);
-        clear();
-        out(0);
-        out(1);
-        out(2);
-        out(3);
         reset++;
     }
+    clear();
+    out(0);
+    out(1);
+    out(2);
+    out(3);
     reset = 0;
+    code = 0;
     if(running == true){
         requestAnimationFrame(run);
     }
