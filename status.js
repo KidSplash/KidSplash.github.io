@@ -35,7 +35,7 @@ const naviHtml = `
   </div>
 `;
 
-const dailyPkmn = ocument.getElementById("dailyPkmn");
+const dailyPkmn = document.getElementById("dailyPkmn");
 if (dailyPkmn) {
   document.getElementById("dailyPkmn").textContent = "The Pokemon of today is " + days[day] + ". In the month of " + months[month] + " and the season of " + seasons[season] + ".";
 }
