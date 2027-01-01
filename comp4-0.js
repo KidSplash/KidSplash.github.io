@@ -64,8 +64,11 @@ const opCode = function(op){
     }else if(op === 8){
         let a = (NA * 2) - 1;
         let b = (NB * 2) - 1;
-        A = A * -a + B * -b;
-        NA = +(A < 0);
+        A = A * (1 - NA * 2) + B * (1 - NB * 2);
+        if(A < 0){
+            NA = 1;
+            A *= -1;
+        }
         A = A & 0xF;
     }else if(op === 9){
         if(NA === 0){ A++; }
