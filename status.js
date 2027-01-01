@@ -1,6 +1,6 @@
 const now = new Date();
 const startOfYear = new Date(now.getFullYear(), 0, 1);
-const day = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(now.getFullYear(), 0, 1)) / 86_400_000) + 1;
+const day = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(now.getFullYear(), 0, 1)) / 86_400_000);
 const month = now.getMonth();
 const season = Math.floor((month + 1) / 3);
 
@@ -35,7 +35,7 @@ const naviHtml = `
   </div>
 `;
 
-document.getElementById("dailyPkmn").textContent = "The Pokemon of today is " + days[day] + ". In the month of " + months[month] + "and the season of " + seasons[season];
+document.getElementById("dailyPkmn").textContent = "The Pokemon of today is " + days[day] + ". In the month of " + months[month] + " and the season of " + seasons[season] + ".";
 
 document.getElementById('status').innerHTML = statusHtml;
 const fold0 = document.getElementById('navi');
