@@ -35,7 +35,10 @@ const naviHtml = `
   </div>
 `;
 
-document.getElementById("dailyPkmn").textContent = "The Pokemon of today is " + days[day] + ". In the month of " + months[month] + " and the season of " + seasons[season] + ".";
+const dailyPkmn = ocument.getElementById("dailyPkmn");
+if (dailyPkmn) {
+  document.getElementById("dailyPkmn").textContent = "The Pokemon of today is " + days[day] + ". In the month of " + months[month] + " and the season of " + seasons[season] + ".";
+}
 
 document.getElementById('status').innerHTML = statusHtml;
 const fold0 = document.getElementById('navi');
